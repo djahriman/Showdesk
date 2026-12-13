@@ -1,0 +1,24 @@
+Showdesk Studio 0.7.0 for Windows
+End-user licence
+
+Copyright 2026 Showdesk Studio. All rights reserved.
+
+This licence covers the proprietary Showdesk Studio application. By using the application you agree to these terms. If you disagree, do not use it. Third-party components remain subject to their respective licences, which prevail where they grant additional rights. See NOTICES.txt.
+
+Demo and licensed use
+
+You may download and use the official application in demo mode with its watermark. You may use the included rehearsal show to learn and demonstrate Showdesk Studio.
+
+A paid licence grants a perpetual, non-exclusive right to use this release without the watermark on one terminal, including for commercial shows. A terminal is one Windows installation. Each terminal needs its own unlock key, including terminals in a corporate or bulk order. Reinstalling Windows can change the terminal code. Contact the seller for replacement requests. Keep your unlock key private. You remain responsible for obtaining the rights to the materials you use.
+
+You may share the official download link. You may not resell, modify, redistribute or sublicense the proprietary application, distribute unlock keys or defeat activation or watermarking. This licence does not transfer ownership or grant rights to the proprietary source code. Restrictions apply only to the extent permitted by law.
+
+Activation and privacy
+
+Showdesk Studio creates a product-specific terminal code locally using a digest of the Windows installation identifier. The code is a device identifier. Showdesk Studio does not automatically send it to the seller. An email request shares the terminal code, payment reference and email details you include with the seller for order fulfilment. PayPal processes payments separately. Showdesk Studio does not receive your payment credentials. Activation is stored locally for the current Windows user.
+
+Show files can contain imported assets, slides, links and show settings. Review them before sharing. Network sources, remote control and third-party services may communicate with other computers. Use media and show files from trusted sources.
+
+Support and enquiries
+
+Email ahrimanrules@hotmail.com. Nothing in this licence limits rights or remedies that cannot be excluded by law.

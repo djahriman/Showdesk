@@ -1,8 +1,47 @@
-# Showdesk Studio 0.8.1
+# Showdesk Studio 0.8.3
 
-[Quick start and rehearsal show](Quick-start.md) · [Download for Windows x64](https://github.com/djahriman/Showdesk/releases/tag/v0.8.1)
+[Quick start and example shows](Quick-start.md) · [Download for Windows x64](https://github.com/djahriman/Showdesk/releases/tag/v0.8.3)
 
 Save your work and close other versions before launching the portable app. This release is unsigned. Windows may show an unknown publisher warning. The 0.8 series has its own recovery history. Keep your original show and media and save upgraded shows under a fresh name.
+
+## Position a picture
+
+Open **Fieldwork-Picture-in-Picture.mill**. The first cue shows an opening slide beside a cropped test target. Both come from full-width pictures. Try the five layouts with the cue play buttons, or choose the **Layouts** timeline and **Play timeline**.
+
+1. Select a visible layer or clip. Click **Resize** above the Main canvas. You can also use the layer selector above the picture to reach a covered layer.
+2. Choose **Layer** to adjust the whole layer or **Clip only** to change just this placement. **Cue layer** indicates an existing cue override. Keyframed clips use **Clip only** to preserve their animation. Existing clip adjustments open in this mode too.
+3. Drag **orange corners** to resize proportionally. The opposite corner stays put. Drag **white edge handles** to crop. Hold **Shift** while dragging an edge to trim the opposite edge equally. Check that the circles remain round. Double-click an edge handle to clear that crop without losing the size or position.
+4. Drag inside the picture to move it. Snap to the centre or edges. Hold **Alt** to bypass snapping. With the frame focused, use the arrow keys to move one design unit, or Shift and arrows for ten.
+5. **Reset** restores size, position and crop in the selected scope. Clip adjustments sit on top of the layer settings. Press **Esc** during a drag to cancel it. Choose **Done** to leave Resize. Save the show to keep your changes.
+
+Changes go live immediately. For private changes, use **Silent edit**. The handles are visible only in the editor. Changing the layout does not take the canvas away from a running Dashboard. To edit Timeline pictures on the canvas, explicitly choose **Play timeline**, then pause if needed. Unlock locked layers before editing. Web players are separate overlays and do not have canvas handles.
+
+## Set up a recording
+
+1. Click **Record output** beside LTC. The show continues while you choose settings.
+2. Enter a filename and use **Browse** to choose a folder. The default name includes the local date and time. Showdesk adds the file extension. If a file already exists, choose a different name.
+3. Choose the file format and both codecs. Showdesk keeps the setting you changed, adjusts incompatible choices and tells you what changed. Check the extension and the summary before starting.
+4. Choose the target frame rate and bitrates. **Auto** scales the video bitrate with the canvas size and frame rate. The storage estimate uses the target rates, so actual file size can vary.
+5. Click **Start recording**. The red **Stop** button shows elapsed time. Stop there or with **Stop recording** in Run show. Wait for the saved filename before closing or disconnecting your drive.
+
+### Formats available to the built-in recorder
+
+| File | Video | Audio |
+| --- | --- | --- |
+| MP4 | H.264, H.265 / HEVC, VP9, AV1 | AAC, Opus |
+| Matroska (MKV) | H.264, H.265 / HEVC, VP8, VP9, AV1 | Opus, uncompressed 32-bit float PCM |
+| WebM | VP8, VP9, AV1 | Opus |
+
+**No audio** creates a video-only file. The list depends on what the built-in recorder reports for this computer. External FFmpeg encoders and Windows codec packs are separate.
+
+For a first take, try **MP4, H.264, AAC, 30 fps**. These are the defaults when available. The recorder remembers your folder and encoding choices locally after starting. **Defaults** resets encoding without changing the destination. **Cancel** closes setup without creating a file.
+
+### What the recording includes
+
+- The Main picture and, when selected, Main stereo. Master colour, delay, mute and blackout apply. Freeze holds the picture while audio continues. Silent edit records the live programme. Demo mode retains its watermark.
+- Editor controls, resize handles, external web overlays, separate audio routes, alternate canvases and downstream projector mapping are excluded.
+- The file keeps the opening canvas size up to 3,840 pixels on its longer edge and 8,294,400 pixels total, rounded down to even dimensions. Later aspect changes are letterboxed.
+- The frame rate and bitrates are targets. Rehearse on your recording computer with your actual media and drive. Check that your destination player supports the chosen combination. An interrupted recording may be incomplete.
 
 ## Dashboard playback while editing Timeline
 

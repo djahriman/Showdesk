@@ -1,8 +1,32 @@
-# Showdesk Studio 0.8.1 quick start
+# Showdesk Studio 0.8.3 quick start
 
-[Download for Windows x64](https://github.com/djahriman/Showdesk/releases/download/v0.8.1/Showdesk-Studio-0.8.1-Windows-x64.exe) · [Fieldwork rehearsal](https://github.com/djahriman/Showdesk/releases/download/v0.8.1/Fieldwork-Rehearsal.mill) · [Operator guide](Guide.md)
+[Download for Windows x64](https://github.com/djahriman/Showdesk/releases/download/v0.8.3/Showdesk-Studio-0.8.3-Windows-x64.exe) · [Picture-in-picture sample](https://github.com/djahriman/Showdesk/releases/download/v0.8.3/Fieldwork-Picture-in-Picture.mill) · [Operator guide](Guide.md)
 
-The portable app is unsigned. Windows may show an unknown publisher warning. Save your work and close other versions before launching it. Keep a copy of your existing show and media. Save the upgraded show under a fresh name because earlier versions can lose newer settings.
+Close other Showdesk versions first. Keep your original show and media, and save this version under a new name. Older releases ignore new crops and clip adjustments. Your existing activation still applies. Windows may warn about the unsigned portable executable.
+
+## Position a picture
+
+Open **Fieldwork-Picture-in-Picture.mill**. The first cue shows an opening slide beside a cropped test target. Both come from full-width pictures. Try the five layouts with the cue play buttons, or choose the **Layouts** timeline and **Play timeline**.
+
+![Selected camera layer with corner and crop handles](Canvas-controls.png)
+
+1. Select a visible layer or clip. Click **Resize** above the Main canvas. You can also use the layer selector above the picture to reach a covered layer.
+2. Choose **Layer** to adjust the whole layer or **Clip only** to change just this placement. **Cue layer** indicates an existing cue override. Keyframed clips use **Clip only** to preserve their animation. Existing clip adjustments open in this mode too.
+3. Drag **orange corners** to resize proportionally. The opposite corner stays put. Drag **white edge handles** to crop. Hold **Shift** while dragging an edge to trim the opposite edge equally. Check that the circles remain round. Double-click an edge handle to clear that crop without losing the size or position.
+4. Drag inside the picture to move it. Snap to the centre or edges. Hold **Alt** to bypass snapping. With the frame focused, use the arrow keys to move one design unit, or Shift and arrows for ten.
+5. **Reset** restores size, position and crop in the selected scope. Clip adjustments sit on top of the layer settings. Press **Esc** during a drag to cancel it. Choose **Done** to leave Resize. Save the show to keep your changes.
+
+Changes go live immediately. For private changes, use **Silent edit**. The handles are visible only in the editor. Changing the layout does not take the canvas away from a running Dashboard. To edit Timeline pictures on the canvas, explicitly choose **Play timeline**, then pause if needed. Unlock locked layers before editing. Web players are separate overlays and do not have canvas handles.
+
+## Make your first recording
+
+![Record output with MP4, H.264 and AAC selected](Record-output.png)
+
+1. Click **Record output**, enter a filename and choose **Browse** to select the folder.
+2. Start with **MP4**, **H.264**, **AAC** and **30 fps**. Check the file extension and estimated space per hour. If a selection changes another setting, the window tells you which one changed.
+3. Click **Start recording**, switch cues, then use the red **Stop** control. Wait for the saved filename to appear. The picture-in-picture example is silent. To check audio, include a clip routed to Main stereo.
+
+The recorder captures Main, including the demo watermark when applicable. It excludes web overlays, editor controls, separate audio outputs and downstream projector mapping. See [recording formats and limits](Guide.md#set-up-a-recording) before a live event.
 
 ## Dashboard playback while editing Timeline
 
@@ -13,11 +37,11 @@ Start or pause a Dashboard cue, then click **Timeline**, pick a timeline from th
 - **Play timeline** deliberately replaces the Dashboard output from the edit cursor. The clip and segment play buttons also take over. Returning to Dashboard after that explicit take recalls the saved cue and layer times paused. Use the Play/Pause control or P to resume. When external chase is active, disconnect it before a manual timeline take.
 - When there is no Dashboard playback to retain, opening Timeline works as before. Selecting a different dashboard, opening a different show or using Undo still changes transport state. The layout change does not isolate shared layers, library assets, linked timeline contents or output settings. Use Silent edit when those changes need to stay off air.
 
-## Try the example show
+## Rehearse cue changes
 
 ![Run show with Welcome on air and Countdown queued](Run-show.png)
 
-1. Open **Fieldwork-Rehearsal.mill**. It uses generated titles and colours with no linked files, audio or outgoing commands. Demo mode overlays a watermark.
+1. Open the [nine-cue Fieldwork rehearsal](https://github.com/djahriman/Showdesk/releases/download/v0.8.1/Fieldwork-Rehearsal.mill) from the previous release. It uses generated titles and colours with no linked files, audio or outgoing commands. Demo mode overlays a watermark.
 2. Click **Show Readiness** beside Run show. Try the Review filter. With no projector window open, a display warning is expected. Click **Export report** to save a dated JSON report of the checks. The totals count checks. One cue can have several checks.
 3. Close the panel. Click **Run show**, then **GO** once to start. Use **Rundown ↗** for a read-only caller window. GO again starts a 20-second countdown. The opening follows automatically. The next manual GO skips the partner card and takes the speaker slide.
 4. Choose a different NEXT cue during the countdown. While in Run show, a manually selected NEXT is also the next automatic take. The controller honours external chase separately. Arrow keys select, Space takes, P pauses and B toggles blackout.

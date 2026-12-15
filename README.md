@@ -1,19 +1,19 @@
 # Showdesk Studio
 
-**Cue-based playback for Windows** · [Download 0.8.1 for Windows x64](https://github.com/djahriman/Showdesk/releases/download/v0.8.1/Showdesk-Studio-0.8.1-Windows-x64.exe) · [Sample show](https://github.com/djahriman/Showdesk/releases/download/v0.8.1/Fieldwork-Rehearsal.mill) · [Quick start](Quick-start.md) · [Operator guide](Guide.md)
+**Cue-based playback for Windows** · [Download 0.8.3 for Windows x64](https://github.com/djahriman/Showdesk/releases/download/v0.8.3/Showdesk-Studio-0.8.3-Windows-x64.exe) · [Picture-in-picture sample](https://github.com/djahriman/Showdesk/releases/download/v0.8.3/Fieldwork-Picture-in-Picture.mill) · [Quick start](Quick-start.md) · [Operator guide](Guide.md)
 
 Build a running order for a conference, theatre show or multi-screen presentation. Put the walk-in loop, opening film, speaker slides and closing titles in cue columns. Press a column’s play button to launch its layers together, or use **GO** to step through the show.
 
-![Showdesk Studio with the nine-cue Fieldwork rehearsal open in Dashboard](Showdesk-Studio.png)
+![Showdesk Studio with the camera target cropped beside an opening slide](Showdesk-Studio.png)
 
-## Try the rehearsal
+## Try picture in picture and recording
 
-1. Download **Showdesk-Studio-0.8.1-Windows-x64.exe** and **Fieldwork-Rehearsal.mill** from [Releases](https://github.com/djahriman/Showdesk/releases/tag/v0.8.1). The portable app is unsigned. Windows may show an unknown publisher warning.
-2. Open the sample in Showdesk. Choose **Show Readiness** to check media, devices, timing and displays. A display warning is expected when no output window is open.
-3. Choose **Run show** and press **GO** for the welcome screen. Press **GO** again for a 20-second countdown. The opening follows automatically. The next **GO** skips the optional card and takes the speaker slide.
-4. Choose **Unlock editing** and switch to **Timeline**. The Dashboard cue keeps its current playback state while you position the edit cursor. **Play timeline** takes control of the output. Returning after that take restores the Dashboard paused.
+1. Download **Showdesk-Studio-0.8.3-Windows-x64.exe** and **Fieldwork-Picture-in-Picture.mill** from [Releases](https://github.com/djahriman/Showdesk/releases/tag/v0.8.3). The portable app is unsigned. Windows may show an unknown publisher warning.
+2. Open the sample. Choose **Side crop**, **Inset** or **Split** to try different ways of framing the same pictures. The five cues include their own images and use no external media.
+3. Click **Resize** above the canvas. Drag an orange corner to scale the camera target or a white edge to crop it. The circles stay round. Choose **Clip only** to leave the other cues unchanged.
+4. Click **Record output** beside LTC. Choose a folder and filename, check the codecs, then select **Start recording**. Try switching cues, click **Stop** and play back the file. The sample is silent.
 
-When upgrading, keep a copy of the original show and media. Save the new show under a different name. Demo mode adds a watermark to video output. You can activate the same app without reinstalling.
+Save upgraded shows under a new name and keep the original media. Older versions ignore the new crop and clip adjustments. Demo mode watermarks the picture. You can activate the same app without reinstalling.
 
 ## A$199 per terminal
 
@@ -32,6 +32,8 @@ Each terminal has a separate code. Activation works offline once you have the ke
 | --- | --- |
 | Call the show | Column play and pause, transitions, auto-follow, skipped cues, manual NEXT and a detachable rundown |
 | Program a sequence | Layer groups, cue overrides, trims, timeline zoom, keyframes, linked timelines and resizable grids |
+| Compose a picture | Scale and crop on the canvas in Dashboard or Timeline, with layer and clip controls |
+| Record Main | MP4, MKV or WebM with codec choices, optional stereo, frame rate and bitrate settings |
 | Work with media | Direct movie playback, source trims, full-length scrubbing, audio track selection and stereo downmix |
 | Present a deck | PowerPoint and PDF pages, slides as cue columns and supported embedded media |
 | Route displays | GPU compositing, custom canvas sizes, slices, corner pinning, edge blending, master colour and display calibration |

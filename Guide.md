@@ -1,18 +1,72 @@
-# Showdesk Studio 0.7.0 for Windows
+# Showdesk Studio 0.8.1
 
-## Getting started
+[Quick start and rehearsal show](Quick-start.md) · [Download for Windows x64](https://github.com/djahriman/Showdesk/releases/tag/v0.8.1)
 
-Download [the Windows x64 portable executable](https://github.com/djahriman/Showdesk/releases/download/v0.7.0/Showdesk-Studio-0.7.0-Windows-x64.exe). Close earlier Showdesk versions, then open the downloaded file. The app is unsigned. The local control service uses loopback port 4991. Save edits to older shows under a new name. This version writes Showdesk format 4.
+Save your work and close other versions before launching the portable app. This release is unsigned. Windows may show an unknown publisher warning. The 0.8 series has its own recovery history. Keep your original show and media and save upgraded shows under a fresh name.
 
-Choose **Open** and select [Stage-rehearsal.mill](https://github.com/djahriman/Showdesk/releases/download/v0.7.0/Stage-rehearsal.mill). Launch a cue with its play button, use **GO** to advance and try **Blackout** to cut the picture. The sample uses generated titles and colours.
+## Dashboard playback while editing Timeline
 
-## Activation
+Start or pause a Dashboard cue, then click **Timeline**, pick a timeline from the top selector or create a new one. The canvas label identifies the Dashboard cue feeding the outputs. Its players, audio, fades and cue clock continue. If you paused before switching, the picture stays at that position.
 
-The app opens in demo mode with watermarked video. Select **Buy / Activate** on the computer that will run the show. A perpetual licence for this release costs **A$199 per terminal**. Ask [by email](mailto:ahrimanrules@hotmail.com) for corporate or bulk pricing before paying for multiple terminals.
+- Click or drag on the timeline ruler to set the edit cursor. The arrow keys move this cursor. Editing, selecting a region and changing timelines leave the Dashboard transport alone. Each sequence remembers its cursor and horizontal scroll while this show is open.
+- The bar under the canvas, right-hand players, GO, Space, P and Run show still control Dashboard. Timed GO, media follow and external control can advance a live cue while you work. Click **Dashboard** to return to the current cue and the original layer selection.
+- **Play timeline** deliberately replaces the Dashboard output from the edit cursor. The clip and segment play buttons also take over. Returning to Dashboard after that explicit take recalls the saved cue and layer times paused. Use the Play/Pause control or P to resume. When external chase is active, disconnect it before a manual timeline take.
+- When there is no Dashboard playback to retain, opening Timeline works as before. Selecting a different dashboard, opening a different show or using Undo still changes transport state. The layout change does not isolate shared layers, library assets, linked timeline contents or output settings. Use Silent edit when those changes need to stay off air.
 
-1. Check that your terminal code is visible. Choose **Pay with PayPal** and check the amount and recipient **@djahriman**.
-2. Choose **Open email** and add your PayPal transaction ID. Send the terminal code and transaction ID to **ahrimanrules@hotmail.com**. If you use webmail, choose **Copy request** and paste it into your message.
-3. After payment verification, paste the entire unlock key from the email reply into **Buy / Activate** and choose **Activate**. Keep the reply. The licence works offline on that terminal.
+## Main playhead
+
+In Dashboard mode the bar under the canvas follows the active movie or clip. Hover over the bar to see a position and total duration. On wider layouts the total also appears beside the bar. Dragging pauses playback while you scrub and resumes it on release if it was running. Use Left and Right to step by one second or hold Shift for a tenth of a second.
+
+When several layers are playing, click a running clip to use it as the reference. Without a selected clip, the bar follows the longest visible video or linked timeline, then audio. It respects clip length, in point, speed and looping. Stills and untimed cues use the existing cue duration. When Timeline controls the output, the bar covers the whole timeline. When Dashboard continues playing during Timeline edits, it stays on the Dashboard clip.
+
+Scrubbing the main bar keeps the other non-independent players aligned within the same cue. An independent layer keeps its own clock. If the reference clip is independent, only its player moves. The cue header still shows the programmed cue timing. Timed GO and timed cue endings keep their own schedules. To change just one player, use its slider on the right.
+
+## Library
+
+Drag a file from the library onto a dashboard cell or timeline layer. The selected file stays highlighted in the same place, so you can drag the next item without scrolling back. Each filter keeps its own scroll position while the show is open.
+
+## Direct video import
+
+Use **Files → Open folder** to select several files, then choose **Add to Library**. You can also choose **Import** or drag files onto a timeline layer. Individual files appear as soon as they are ready. Another selection can be added while an import is running. Cancel a pending file from the Library.
+
+Showdesk opens the original movie. It does not make a second video file on import or playback. The system decoder handles compatible video. If the system cannot open a picture, the software decoder can read frames from the original file into memory. The software path can use significantly more CPU and supports fewer colour formats than hardware playback. Check your actual material before a show.
+
+When Windows cannot decode an embedded soundtrack, Showdesk requests short blocks of audio from the source. **Clip → Soundtrack** lets you select a track when several are present. **Layer → Audio mix** defaults to stereo, including dialogue from the centre channel. Choose discrete output only on a compatible interface. Advanced inspection and software decoding use FFprobe and FFmpeg installed separately on the computer.
+
+## Saving and relocating shows
+
+New desktop video imports are linked to the original files. Both **Save** and automatic recovery use those links. Keep the original folders available. An individual .mill file no longer carries newly linked movies to another PC. Back up the source media with your show.
+
+If a file moved, permission expired or you changed computers, select the missing clip, open **Properties → Clip → Relink media** and choose the original. Save the updated show. Older embedded media and presentation assets can still be stored inside older shows. Opening a show previously saved with a prepared copy cannot restore detail from a different original. Import the original source file to use it directly.
+
+## Players / Time Left
+
+Each active row has a media-type icon, name, time remaining, end behaviour and a pause button. The full-width slider works on both dashboards and timelines.
+
+- Click anywhere on the bar to jump or drag to scrub. Hover to see the target and duration.
+- With the slider focused, use **Left** or **Right** to step by one second. Hold **Shift** for a tenth of a second.
+- In a dashboard, seeking changes that layer. In a timeline, it moves the common playhead within the selected region.
+- Live sources have a distinct icon. Live feeds without a seekable position cannot be scrubbed in the dashboard.
+
+## Output Properties
+
+Choose **Output Properties** beside **Properties** on the right. These are show-wide controls. They affect the composited picture across cues, program preview, projector routes and internal video sends. Reference alignment patterns and the demo watermark are separate. The original media is unchanged.
+
+- **Mode** selects colour, greyscale or a single red, green or blue channel shown as greyscale.
+- **RGB levels** defaults to full range. Video levels scale the picture to 16–235. Keep full range if the GPU or destination already performs this scaling. The setting changes image values inside Showdesk and does not configure the physical HDMI or SDI signal.
+- Adjust **Brightness**, **Contrast**, **Saturation**, **Gamma** or individual RGB gains. Click a number to type a value. Double-click a slider to restore its default.
+- **Bypass** temporarily shows the unadjusted output. **Reset all** restores neutral settings. Blackout still sends black.
+- Save the show to keep the settings. Changes affect live output immediately outside Silent edit. Use Apply to live during Silent edit.
+
+Click the toolbar **fps** readout for source frame rate, dropped frames and sync diagnostics. Test at the intended output resolution and display refresh rate.
+
+## Moving clips
+
+- On **Dashboard**, turn on **Edit board**. Drag a clip to an empty cell to move it to another layer, cue, or both. A green outline marks a valid target. A red outline means the destination is unavailable.
+- Hold **Ctrl** while dropping to copy a clip. Hold **Shift** to swap two single-cell clips. A clip spanning several cues moves as a unit. There must be room for all its columns.
+- On **Timeline**, **Edit timeline** starts enabled. Drag the middle of a clip across time and layers. **Shift** holds its start time fixed. Drag either edge to trim. Use **Alt** to bypass snapping. Switch **Edit timeline** off to select without dragging or trimming.
+- **Escape** cancels a drag. A locked layer cannot be a source or destination. Use **Undo** to reverse a completed edit. Undo pauses playback.
+- Edits on an active cue can change output. **Silent edit** keeps the running output separate while you make changes. **Run show** is the operator view.
 
 ## Editing the grid
 
@@ -80,24 +134,24 @@ Each display in **Outputs** has its own resolution. Choose a preset or enter cus
 
 ## First rehearsal
 
-1. **Open** a copy of an existing Showdesk .mill file. Save under a fresh name. Older builds cannot read this format. Native .millumin support is limited to selected dashboard information and may require relinking media.
+1. **Open** a copy of an existing Showdesk .mill file. Save under a fresh name. Earlier versions may lose newer settings. Native .millumin support is limited to selected dashboard information and may require relinking media.
 2. **Open folder**, tick files and add them to the library. PDFs and slides stay grouped as presentations. Drag the media onto a timeline layer or dashboard cell. Drag a clip edge to trim. Each layer has opacity, volume and lock controls on the left.
-3. For 3840 × 2160 choose **Studio → Canvases & slices → 4K UHD → Set resolution**. The default is 1920 × 1080. **Preflight** reports the GPU, sources, audio devices and open displays.
+3. For 3840 × 2160 choose **Studio → Canvases & slices → 4K UHD → Set resolution**. The default is 1920 × 1080. **Show Readiness** reports the GPU, sources, audio devices and open displays.
 4. Choose **Outputs → Open display**. Move the window to the correct screen and double-click it for fullscreen. Test patterns are local to the selected display. Verify each physical output before going live.
 5. Choose **Run show** from a dashboard or a timeline. Click a list item to queue it privately. Use **GO** or Space to take it. At the start GO plays the first item unless you selected another. Up and down change the preview. **P** pauses or resumes, **B** toggles blackout. **Fade to black** uses the duration in Show settings. **Unlock editing** leaves playback running.
-6. **Ctrl+S** collects file media, show programming and output geometry into one .mill file. Reconnect cameras and external feeds after loading. Save panel sizes locally with **Studio → Workspace presets**.
+6. **Ctrl+S** saves programming, video links, other file media and output geometry in a .mill file. Reconnect cameras and external feeds after loading. Save panel sizes locally with **Studio → Workspace presets**.
 
 ## Programming
 
 Click a number next to a slider to enter a value. Enter commits, Escape cancels and clicking away applies a valid edit. Speed accepts 0.25 to 4 in steps of 0.01. Layer and master percentages are 0 to 100.
 
-- Use the two selectors at the top to switch dashboards and timelines. The + buttons create new ones. Switching pauses playback. Layer names, transforms and routing are shared across the show. Removing a layer affects every workspace.
+- Use the two selectors at the top to switch dashboards and timelines. The + buttons create new ones. Switching to Timeline keeps an active Dashboard running. Choosing a different dashboard pauses playback. Layer names, transforms and routing are shared across the show. Removing a layer affects every workspace.
 - Drag cue headings to reorder. Use the column menu to insert, copy or delete. Click a column button to play all layers, click it again to pause, then click once more to resume. Shift-click restarts. Set the incoming transition below the heading. Set **Span columns** on a clip to continue through following empty cells. Another clip on that layer replaces it.
 - The **Cue** inspector holds notes, colour, duration and end action. Use the player settings or choose wait for GO, pause, stop or follow at duration. **Finish loop on GO** waits for the longest remaining active loop. Press GO again to take immediately.
 - **Segments** adds named boundaries at the playhead. Set an intro in seconds to play the opening portion once before repeating the rest. Use **Play** beside a segment to audition it. Shift+Space takes the next segment in the editor. **Snap** aligns drags to markers, neighbouring clips and the playhead. Hold Alt to bypass it.
 - **Link timeline** creates a library item. Drag it to a dashboard cell or another timeline and choose a segment in the Clip inspector. Links reflect edits to the source. Circular nesting is blocked.
 - **Silent edit** keeps the running output going while you rehearse privately. Exit to return to it. **Ctrl+Z** and **Ctrl+Y** restore snapshots and pause playback. History keeps up to 40 snapshots. Undo or reload requires reconnecting live video.
-- Recovery writes a local copy about eight seconds after an edit. **Studio → Recover latest** and **Previous recovery** access two rolling copies shared across projects. Storage limits apply. Save .mill backups to another drive.
+- Use **Studio → Project recovery** to find the latest automatic copy for a project. **Recover latest** and **Previous recovery** access two recent snapshots. Storage limits apply. Back up .mill files and linked media to another drive.
 
 ## Playback diagnostics
 
@@ -113,7 +167,7 @@ Create canvases in Studio and assign them in the Layer inspector. **All canvases
 
 Open **Audio** and rescan before assigning a layer to another device or pair. The meter measures the primary stereo mix. Master volume, mute and blackout also affect routed players. Pairs above 1/2 require Windows to expose enough channels. Separate devices can drift.
 
-**Studio → Live video** also offers NDI and DeckLink options. Those adapters are video-only, with one incoming network or card feed and one Main output. External sends target 1080p25 on a best-effort basis. NDI requires a compatible runtime. The optional DeckLink adapter needs compatible drivers and a DeckLink-enabled FFmpeg build on PATH. Physical video adapters have not been tested end to end.
+**Studio → Live video** also offers NDI and DeckLink options. One incoming network or card video feed and one Main output are supported. The NDI send offers experimental Main stereo. NDI receive and DeckLink remain video-only. External sends target 1080p25 on a best-effort basis. NDI requires a compatible runtime. The optional DeckLink adapter needs compatible drivers and a DeckLink-enabled FFmpeg build on PATH. Physical video adapters have not been tested end to end.
 
 ## Show control
 

@@ -1,4 +1,4 @@
-Showdesk Studio 0.7.0 | Third-party notices
+Showdesk Studio 0.8.1 | Third-party notices
 
 The Windows package includes Electron and Chromium. See LICENSES.chromium.html in the application runtime for the Chromium notices.
 

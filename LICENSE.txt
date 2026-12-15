@@ -1,4 +1,4 @@
-Showdesk Studio 0.7.0 for Windows
+Showdesk Studio 0.8.1 for Windows
 End-user licence
 
 Copyright 2026 Showdesk Studio. All rights reserved.
